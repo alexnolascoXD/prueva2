@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>Sushi Xochitepec</title>
+    </head>
+    <body>
+        <header><center><h1 style="font-style: italic; color: darkslateblue;">Rollos Empanizados.</h1></center><br>
+        </header>
+        <nav><div class="scroll-menu">
+                <center>
+                    <a href="sushi.html" class="btn active">Inicio</a>
+  <a href="index.html" class="btn active">Entradas </a>
+  <a href="especiales.html" class="btn active">Rollos especiales</a><br>
+  <p></p><br>
+  <a href="casa.html" class="btn active">De la casa </a>
+  <a href="boxes.html" class="btn active">Para compartir</a>
+  <a href="bebidas.html" class="btn active">Bebidas</a>
+  </center>
+</div></nav>
+        <main>
+            
+        </main>
+    </body>
+
+    <style>
+.boton{
+    margin: 0;
+    height: 100vh;
+    background-image: url("imagenes/boton.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 20px;
+     padding: 10px 20px;
+    font-size: 11px;
+    border-radius: 10px;
+    color: white;
+    
+}
+.scroll-menu {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 10px;
+  white-space: nowrap;
+  
+  /* ESTAS LÍNEAS CENTRAN EL CONTENIDO */
+  justify-content: center; /* Centra los botones si caben todos en pantalla */
+  
+  scrollbar-width: none; 
+}
+
+/* Para navegadores Webkit (Chrome/Safari) */
+.scroll-menu::-webkit-scrollbar {
+  display: none;
+}
+
+
+.btn {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: 1px solid #555;
+  background: #222;
+  color: white;
+  cursor: pointer;
+  flex-shrink: 0; /* Evita que los botones se encojan si hay muchos */
+}
+
+.btn.active {
+  background: linear-gradient(90deg, #ff7e5f, #6a11cb); /* Ejemplo de degradado */
+  border: none;
+}
+    </style>
+
+</html>
